@@ -12,6 +12,14 @@ Modular agent skills for extracting and filtering Hacker News entries. Each skil
 ## Install
 
 ```bash
+bunx github:thehumanworks/hn --help
+```
+
+`bunx` builds and caches the Go CLI on first run, so Go 1.22+ must be on `PATH`.
+
+For local development:
+
+```bash
 go build -o hn ./cmd/hn
 ```
 

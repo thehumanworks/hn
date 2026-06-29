@@ -1,0 +1,20 @@
+{
+  "name": "hn",
+  "version": "0.0.0",
+  "description": "Agent-friendly CLI for Hacker News data",
+  "type": "module",
+  "bin": {
+    "hn": "./scripts/hn-bunx.mjs"
+  },
+  "files": [
+    "cmd",
+    "internal",
+    "scripts/hn-bunx.mjs",
+    "go.mod",
+    "go.sum"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thehumanworks/hn.git"
+  }
+}
